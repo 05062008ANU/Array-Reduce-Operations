@@ -1,0 +1,78 @@
+:root{
+    --primary-color: #667eea;
+    --secondary-color:#764ba2;
+    --text-color:white;
+    --container-background:rgba(255, 255, 255, 0.204);
+    --box-shadow:rgba(0, 0, 0, 0.548);
+    --button-background:#ff4757;
+    --text-color:white;
+    --button-hover:orangered;
+    --thead-background:rgb(0 ,0 , 0 , 0.4);
+
+}
+    html, body{
+    margin: 0;
+    height: 100%;
+    background: linear-gradient(90deg,var(--primary-color),var(--secondary-color));
+    color: white;font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .container{
+    width: 800px;
+    min-height: 100px;
+    border-radius: 10px;
+    padding: 30px;
+    background: var(--container-background);
+    box-shadow: var(--box-shadow);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 1s ease;
+}
+section .container h1,
+section .container p{
+    text-align: center;
+}
+section .container button{
+    border: none;
+    width: 250px;
+    height: 40px;
+    background: var(--button-background);
+    color:var(--text-color);
+    border-radius: 5px;
+    margin: 20px 0;
+}
+section .container button:hover{
+    cursor: pointer;
+    background: var(--button-hover);
+}
+section .container table{
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    text-align: center;
+    overflow: hidden;
+
+}
+section .container table thead{
+    background: var(--thead-background);
+}
+section .container table tr{
+    height: 35px;
+    
+}
+section .container table tr td{
+    border-bottom: 1px solid  rgba(255, 255, 255, 0.537);
+    background: var(--container-background);
+}
+
+@keyframes fadeIn {
+    from{opacity : 0; transform : translateY(20px);}
+    to{opacity : 1; transform : translateY(0);}
+}
